@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "goal": "区分债券最基础的入门概念：债券是债权凭证、信用评级代表违约风险、利率与价格大致反向、到期本金与中途市价不同、风险信号需分开判断。",
+  "player": "一名刚接触固定收益的自学者，在判断台核对每一条说法是否符合债券常识。",
+  "source": {
+    "podcastTitle": "《大空头连喊\"必读\"，AI 债市亮红灯：2007 次贷剧本会重演吗？》",
+    "show": "《墙裂坛》",
+    "url": "https://www.xiaoyuzhoufm.com/episode/6b11ff1f8b841ef58e5363ec",
+    "extractionMode": "仅依据网页 shownotes 提纲提炼，未转写音频",
+    "audience": "成人自学为主，兼作入门认知；不面向低龄儿童直接讲解专业层内容"
+  },
+  "inScope": [
+    "债券=债权凭证：把钱借给发行人，到期还本、期间按票面利率收息",
+    "信用评级高低对应违约风险高低",
+    "市场利率与债券价格大致反向",
+    "到期面值本金与中途交易市价不是一回事",
+    "价格、评级、利差是不同信号，不能单凭一个数字下结论"
+  ],
+  "outOfScope": [
+    "CDS 信用违约互换定价与回收率",
+    "回购 Repo 质押率",
+    "市场隐含评级与官方评级档位差",
+    "ABX 指数、2007 次贷结构对比",
+    "银行资本金、巴塞尔协议与对冲盘、美联储缩表、坠落天使踩踏"
+  ],
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "fact",
+      "statement": "债券本质是一张债权凭证：投资者把钱借给发行人（政府、公司或机构），发行人承诺到期归还本金，并在期间按票面利率支付利息。债券对应的是债权，不是公司所有权。",
+      "misconception": "把债券当成和股票一样的所有权凭证；认为买债券可以直接占有公司或分享经营分红。",
+      "sourceId": "dispatch-spec",
+      "section": "fields.leading",
+      "boundary": "concept",
+      "dependsOn": [],
+      "boundaryNote": "入门层：只讲债权、还本、付息；不涉及品种分类（国债/金融债/信用债）与发行条款细节。",
+      "verification": "判断台给出的说法若称\"债券是入股凭证、到期不还本\"，即与本概念冲突，应拦下。"
+    },
+    {
+      "id": "K2",
+      "kind": "fact",
+      "statement": "信用评级越高，代表偿债能力越强、违约风险越低；评级越低（投机级/垃圾级），违约风险越高。风险越高，投资者通常要求更高的利息作为补偿。",
+      "misconception": "认为评级高低只是荣誉标签；或认为低评级债券风险低、收益却必然更高。",
+      "sourceId": "dispatch-spec",
+      "section": "fields.hearsay",
+      "boundary": "concept",
+      "dependsOn": ["K1"],
+      "boundaryNote": "入门层：只讲评级与风险方向的对应；不讲具体评级符号档位、迁移率与利差定价。",
+      "verification": "说法若称\"低评级债券更安全\"，即与本概念冲突，应拦下。"
+    },
+    {
+      "id": "K3",
+      "kind": "fact",
+      "section": "fields.relevance",
+      "statement": "市场利率与已发行债券的价格大致反向：市场利率上行时，票息较低的老债券价格通常下跌；利率下行时，老债券价格通常上涨。",
+      "misconception": "认为利率和债券价格同涨同跌；或认为利率变动与债券价格无关。",
+      "sourceId": "dispatch-spec",
+      "boundary": "concept",
+      "dependsOn": ["K1"],
+      "boundaryNote": "入门层：只给方向关系，不做久期、凸性等定量计算。",
+      "verification": "说法若称\"利率上升，老债券价格一定上升\"，即与本概念冲突，应拦下。"
+    },
+    {
+      "id": "K4",
+      "kind": "fact",
+      "statement": "债券到期时按面值归还本金；中途在市场上买卖的价格会随利率和信用预期上下波动，这个市价不等于到期能拿回的本金。",
+      "misconception": "把中途看到的市价当成到期一定能拿回的本金；或认为债券价格任何时候都等于面值。",
+      "sourceId": "dispatch-spec",
+      "section": "fields.speculation",
+      "boundary": "concept",
+      "dependsOn": ["K1", "K3"],
+      "boundaryNote": "入门层：区分面值/本金与市价；不讲折价溢价发行、应计利息等细节。",
+      "verification": "说法若称\"债券市价就是到期还本金额、永远不变\"，即与本概念冲突，应拦下。"
+    },
+    {
+      "id": "K5",
+      "kind": "fact",
+      "statement": "价格波动、评级下调、信用利差走阔是不同的风险信号，需要分开看；不能仅凭其中一个数字就推断市场要崩盘。",
+      "misconception": "看到价格下跌就直接等同于违约或崩盘；把单一信号当成完整结论。",
+      "sourceId": "dispatch-spec",
+      "section": "fields.character",
+      "boundary": "concept",
+      "dependsOn": ["K2", "K3"],
+      "boundaryNote": "入门层：强调信号区分与谨慎判断；本期播客中的 CDS、回购、隐含评级等专业推断不在本游戏范围内。",
+      "verification": "说法若称\"出现一个风险信号就可以判定必然崩盘\"，即与本概念冲突，应拦下。"
+    },
+    {
+      "id": "K6",
+      "kind": "skill",
+      "section": "scenarios[].acts[].turns and fields",
+      "statement": "对每一条待判断说法，先对照对应债券常识，成立的放行，与常识冲突的拦下并指出冲突点；拿不准时先回到概念本身，不凭直觉下结论。",
+      "misconception": "看到说法就放行；拦下一条本就成立的说法；或在证据出现前抢答。",
+      "verification": "后续替换题库后：正确说法放行，冲突说法按对应概念拦下；在判定窗口内完成判断。",
+      "sourceId": "dispatch-spec",
+      "boundary": "concept",
+      "dependsOn": ["K1", "K2", "K3", "K4", "K5"]
+    }
+  ]
+}

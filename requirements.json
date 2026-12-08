@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "frozen": true,
+  "requirements": [
+    {
+      "id": "R1",
+      "source": "template",
+      "text": "Clear the matching call, then interrupt the second packet on its contradictory field.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": [
+          "pass",
+          "pass",
+          "pass",
+          "leading"
+        ],
+        "expect": "st === \"playing\" && s.calls.map((call) => call.kind).join() === \"passed,sustained\" && s.jury === 25"
+      }
+    },
+    {
+      "id": "R2",
+      "source": "domain",
+      "text": "A correct ground expires after the decision window. The call enters the workflow and costs trust.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": [
+          "pass",
+          "pass",
+          "pass",
+          "wait",
+          "wait"
+        ],
+        "expect": "st === \"playing\" && s.calls.at(-1).kind === \"missed\" && s.jury === 15"
+      }
+    },
+    {
+      "id": "R3",
+      "source": "template",
+      "text": "A correct objection adds four trust and preserves warning capacity.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": [
+          "pass",
+          "pass",
+          "pass",
+          "leading"
+        ],
+        "expect": "s.reward === 4 && s.patience === 5"
+      }
+    }
+  ],
+  "ruleSources": [
+    {
+      "id": "dispatch-spec",
+      "publisher": "Hold the Run",
+      "file": "game/data/rules.json",
+      "version": "1",
+      "summary": "Authored dispatch procedure. Fields, comparators, ranges, claims and thresholds are defined per scenario.",
+      "scope": "public"
+    }
+  ]
+}

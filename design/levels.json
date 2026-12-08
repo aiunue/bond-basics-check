@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "sessionMinutes": 2,
+  "beats": [
+    {
+      "id": "opening",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "newConcepts": [
+        "放行前先对照常识底单。"
+      ],
+      "rules": [
+        "K1",
+        "K2",
+        "K3",
+        "K8",
+        "K9"
+      ],
+      "goal": "对照常识底单核对债券说法，成立的放行，冲突的按对应概念拦下。"
+    },
+    {
+      "id": "rush",
+      "kind": "practise",
+      "intendedDifficulty": 2,
+      "newConcepts": [],
+      "rules": [
+        "K1",
+        "K2",
+        "K3",
+        "K4",
+        "K5",
+        "K8",
+        "K9"
+      ],
+      "goal": "对照常识底单核对债券说法，成立的放行，冲突的按对应概念拦下。"
+    },
+    {
+      "id": "closing",
+      "kind": "practise",
+      "intendedDifficulty": 4,
+      "newConcepts": [],
+      "rules": [
+        "K1",
+        "K2",
+        "K3",
+        "K4",
+        "K5",
+        "K6",
+        "K7",
+        "K8",
+        "K9",
+        "K10"
+      ],
+      "goal": "对照常识底单核对债券说法，成立的放行，冲突的按对应概念拦下。"
+    },
+    {
+      "id": "end",
+      "kind": "rest",
+      "intendedDifficulty": 1,
+      "newConcepts": [],
+      "rules": [
+        "K1",
+        "K2",
+        "K3",
+        "K4",
+        "K5",
+        "K6",
+        "K7",
+        "K8",
+        "K9",
+        "K10"
+      ],
+      "goal": "对照常识底单核对债券说法，成立的放行，冲突的按对应概念拦下。"
+    }
+  ],
+  "turnPressure": {
+    "turnPath": [
+      "calls",
+      "length"
+    ],
+    "pressurePath": [
+      "pressure"
+    ],
+    "checkpoints": [
+      {
+        "turn": 0,
+        "intendedDifficulty": 1
+      },
+      {
+        "turn": 6,
+        "intendedDifficulty": 2
+      },
+      {
+        "turn": 12,
+        "intendedDifficulty": 4
+      }
+    ]
+  }
+}

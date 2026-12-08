@@ -1,0 +1,104 @@
+{
+  "id": "hold-the-run",
+  "pack": "ink-and-paper",
+  "world": "Fixed-Income Study Corner",
+  "domain": "Bond basics concept check: pass claims that match common sense, block contradictions.",
+  "art": {
+    "machine": "press",
+    "symbols": [
+      "#",
+      "↥",
+      "⇥",
+      "±",
+      "⚑",
+      "✎",
+      "▤"
+    ]
+  },
+  "locales": {
+    "en": {
+      "title": "Bond Basics Check",
+      "room": "Fixed-Income Study Corner",
+      "speaker": "Claim speaker",
+      "sheet": "Common-sense record",
+      "wire": "Claim line",
+      "subject": "Bond claim",
+      "hold": "Block the claim",
+      "sent": "Claim passed",
+      "stalled": "Held for review",
+      "lost": "Claim flawed",
+      "stopped": "Desk closed",
+      "goal": "Reach {target} trust. Pass claims that match common sense; block contradictions.",
+      "scenarios": {
+        "market-run": "Basics round",
+        "festival-run": "Mixed review"
+      },
+      "acts": {
+        "opening": "First pass",
+        "rush": "Intensive review",
+        "closing": "Archive review"
+      },
+      "fields": {
+        "leading": "Claim nature",
+        "hearsay": "Credit rating",
+        "relevance": "Rate & price",
+        "speculation": "Principal vs price",
+        "character": "Risk signals",
+        "expert": "Holder status",
+        "authentication": "Interest source"
+      },
+      "grounds": {
+        "leading": "Claim nature",
+        "hearsay": "Credit rating",
+        "relevance": "Rate & price",
+        "speculation": "Principal vs price",
+        "character": "Risk signals",
+        "expert": "Holder status",
+        "authentication": "Interest source"
+      },
+      "values": {}
+    },
+    "zh-CN": {
+      "title": "债券入门判断",
+      "room": "固收自习室",
+      "speaker": "陈述人",
+      "sheet": "常识底单",
+      "wire": "题面听筒",
+      "subject": "债券说法",
+      "hold": "拦下说法",
+      "sent": "说法通过",
+      "stalled": "待复核",
+      "lost": "说法有误",
+      "stopped": "判断台关闭",
+      "goal": "让信任值达到 {target}。与常识一致的说法放行，冲突的及时拦下。",
+      "scenarios": {
+        "market-run": "基础概念局",
+        "festival-run": "综合辨析局"
+      },
+      "acts": {
+        "opening": "首轮判断",
+        "rush": "密集辨析",
+        "closing": "复核归档"
+      },
+      "fields": {
+        "leading": "债权性质",
+        "hearsay": "信用评级",
+        "relevance": "利率与价格",
+        "speculation": "本金与市价",
+        "character": "风险信号",
+        "expert": "持有人身份",
+        "authentication": "利息来源"
+      },
+      "grounds": {
+        "leading": "债权性质",
+        "hearsay": "信用评级",
+        "relevance": "利率与价格",
+        "speculation": "本金与市价",
+        "character": "风险信号",
+        "expert": "持有人身份",
+        "authentication": "利息来源"
+      },
+      "values": {}
+    }
+  }
+}
